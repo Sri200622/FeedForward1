@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — FeedForward</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><h2>FeedForward</h2></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="signup.html">SIGN UP</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth-box">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="liEmail" placeholder="Email" required>
+        <input type="password" id="liPass" placeholder="Password" required>
+        <select id="liRole" required>
+          <option value="" disabled>Select your role</option>
+          <option value="Donor">Donor</option>
+          <option value="Volunteer">Volunteer</option>
+          <option value="Receiver">Receiver (NGO)</option>
+          <option value="Admin">Admin</option>
+        </select>
+        <button type="submit">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
